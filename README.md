@@ -21,8 +21,7 @@ GicAMPS-main/
 ├── model_saved_max_upsampling_3/      # 抗菌谱多标签模型
 ├── GRAMPA/                            # 病原菌 MIC 活性记录表
 ├── ZBYAMP/                            # 抗菌肽 / 非抗菌蛋白语料
-├── 抗菌肽数据集/                        # 公开二分类基准数据集与预处理脚本
-└── AMP-web项目/web_local/              # 完整可运行的 Web 应用（含全部模型与依赖）
+├── AMP-dataset/                        # 公开二分类基准数据集与预处理脚本
 ```
 
 > `models/`、`models_saved/`、`model_saved_max_upsampling_3/` 与 `AMP-web项目/web_local/` 下的同名目录互为副本。**实际运行请使用 `AMP-web项目/web_local/`**，顶层目录为算法与权重的抽取版本。
@@ -192,5 +191,3 @@ python Ori_dataset/fold0/balance.py     # 就地覆写该 fold 的 NAMP_tr.fa
 - `抗菌肽数据集/`：AMPScan、Bi-LSTM、iAMP、MAMP 四个公开抗菌肽预测基准的原始数据划分；
 - `ZBYAMP/`：抗菌肽阳性集来自 APD3、DRAMP、LAMP、AMPfun、CAMPSQ、ADAM、dbAMP、AVP 等数据库，阴性集来自 UniProt 与 repoPD；
 - `mistral_peptide/`：主干模型基于 `RaphaelMourad/Mistral-Peptide-v1-422M` 微调得到。
-
-仓库内未提供 `LICENSE` 文件，使用前请确认各上游数据集与模型的许可条款。
