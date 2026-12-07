@@ -175,10 +175,10 @@ python Ori_dataset/fold0/balance.py     # 就地覆写该 fold 的 NAMP_tr.fa
 
 **Yun Zuo¹\*, Zhihao Liu¹, Bangyi Zhang², Zhaohong Deng¹, Hongwei Yin³, Xiangxiang Zeng²\*, Anjing Zhao⁴\***
 
-¹ School of Artificial Intelligence and Computer Science, Jiangnan University and Engineering Research Center of Intelligent Technology for Healthcare, Ministry of Education, Wuxi 214122, China
-² College of Computer Science and Electronic Engineering, Hunan University, Changsha 410082, China
-³ Neurovascular Center, the First Affiliated Hospital of Naval Military Medical University, Shanghai 200000, China
-⁴ Department of Oncology, the First Affiliated Hospital of Naval Military Medical University, Shanghai 200000, China
+¹ School of Artificial Intelligence and Computer Science, Jiangnan University and Engineering Research Center of Intelligent Technology for Healthcare, Ministry of Education, Wuxi 214122, China  
+² College of Computer Science and Electronic Engineering, Hunan University, Changsha 410082, China  
+³ Neurovascular Center, the First Affiliated Hospital of Naval Military Medical University, Shanghai 200000, China  
+⁴ Department of Oncology, the First Affiliated Hospital of Naval Military Medical University, Shanghai 200000, China  
 
 \* 通讯作者
 
